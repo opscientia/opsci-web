@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>OpSci (Opscientia Labs Inc.) | Open Verification Infrastructure for Science</title>
+  <meta name="description" content="Opscientia Labs Inc. (OpSci) is a U.S. 501(c)(3) nonprofit building Glimmer, DeSciBench, and multi-terabyte open research commons for trustworthy AI-assisted science." />
+  <meta property="og:title" content="OpSci — Open Verification Infrastructure for Trustworthy AI-Assisted Science" />
+  <meta property="og:description" content="U.S. 501(c)(3) nonprofit stewarding Glimmer (MIT), DeSciBench (CC0), and the 61.75 TB Open Neural Discovery Commons." />
+  <meta property="og:url" content="https://opsci.io/" />
+  <meta property="og:type" content="website" />
+  <link rel="canonical" href="https://opsci.io/" />
+  <link rel="icon" href="/opsci-official.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ResearchOrganization",
+    "name": "Opscientia Labs Inc.",
+    "alternateName": ["OpSci", "Opscientia"],
+    "url": "https://opsci.io",
+    "sameAs": [
+      "https://glimmer.science",
+      "https://github.com/opscientia",
+      "https://x.com/opscientia"
+    ],
+    "taxID": "87-3591887",
+    "nonprofitStatus": "Nonprofit501c3",
+    "description": "U.S. 501(c)(3) nonprofit building open verification infrastructure, benchmarks, and computable preprints for trustworthy AI-assisted science.",
+    "email": "shady@opsci.io"
+  }
+  </script>
+</head>
+<body>
+  <header class="site-nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="/">
+        <img src="/opsci-official.svg" alt="OpSci emblem" width="28" height="28" />
+        <span>OpSci</span>
+        <span class="brand-badge">501(c)(3)</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="https://glimmer.science" target="_blank" rel="noreferrer">Glimmer</a>
+        <a href="#programs">Infrastructure</a>
+        <a href="#architecture">Stack</a>
+        <a href="#governance">Transparency</a>
+        <a href="https://github.com/opscientia" target="_blank" rel="noreferrer">GitHub</a>
+        <a class="btn-nav" href="https://glimmer.science" target="_blank" rel="noreferrer">Explore Glimmer &rarr;</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="eyebrow">
+            <span class="dot" aria-hidden="true"></span>
+            U.S. 501(c)(3) Open Science Nonprofit &middot; EIN 87-3591887
+          </div>
+          <h1>Open verification infrastructure for trustworthy AI-assisted science.</h1>
+          <p class="hero-sub">
+            Opscientia Labs Inc. (OpSci) builds open-source software, reproducible benchmarks,
+            and multi-terabyte research commons so laboratories and AI coding assistants can
+            verify scientific claims from raw data to published manuscript &mdash; with zero
+            vendor lock-in.
+          </p>
+          <div class="cta-row">
+            <a class="btn-primary" href="https://glimmer.science" target="_blank" rel="noreferrer">Explore Glimmer &rarr;</a>
+            <a class="btn-secondary" href="https://github.com/opscientia/glimmer" target="_blank" rel="noreferrer">Read the Code on GitHub</a>
+          </div>
+        </div>
+
+        <aside class="inspector" aria-label="Live Glimmer Verification Preview">
+          <div class="inspector-tabs" role="tablist">
+            <button class="tab-btn active" role="tab" aria-selected="true" data-tab="write">Glimmer Write</button>
+            <button class="tab-btn" role="tab" aria-selected="false" data-tab="bench">DeSciBench</button>
+            <button class="tab-btn" role="tab" aria-selected="false" data-tab="commons">Neural Commons</button>
+          </div>
+          <div class="inspector-body">
+            <div class="tab-panel active" id="panel-write" role="tabpanel">
+              <div class="cmd-line">
+                <span>$ glimmer doctor &amp;&amp; glimmer audit</span>
+                <span class="cmd-cost">42 ms &middot; $0 API</span>
+              </div>
+              <ul class="check-list">
+                <li><span>Graph &amp; SHA-256 lineage invariants</span><span class="check-tag ok">9 / 9 PASS</span></li>
+                <li><span>Synthetic PRNG placeholder AST/CSV scan</span><span class="check-tag ok">0 LEAKS</span></li>
+                <li><span>Statistical consistency (statcheck) &amp; retractions</span><span class="check-tag ok">VERIFIED</span></li>
+                <li><span>Local participant-ID (sub-*) privacy firewall</span><span class="check-tag ok">CLEAN</span></li>
+              </ul>
+              <div class="preprint-chip">
+                <strong>@stat{cmi_v2_r2}</strong> &rarr; pinned to <code>ads-glimmer-graph</code> commit <code>e81d606</code> &middot; replayable via <code>glimmer rerun</code>.
+              </div>
+              <div class="inspector-foot">
+                <span>Zero server &middot; Plain Markdown in Git</span>
+                <span>MIT License</span>
+              </div>
+            </div>
+
+            <div class="tab-panel" id="panel-bench" role="tabpanel">
+              <div class="cmd-line">
+                <span>130 OS-sandboxed coding-agent evaluations</span>
+                <span class="cmd-cost">0 LLM Judges</span>
+              </div>
+              <div class="bar-row">
+                <div class="bar-head"><span>Multi-hop lineage (raw files)</span><strong>10&ndash;20%</strong></div>
+                <div class="bar-track"><div class="bar-fill muted" style="width: 18%"></div></div>
+              </div>
+              <div class="bar-row">
+                <div class="bar-head"><span>Multi-hop lineage (Glimmer v0.9.1)</span><strong>96.7&ndash;100%</strong></div>
+                <div class="bar-track"><div class="bar-fill ok" style="width: 98%"></div></div>
+              </div>
+              <div class="bar-row">
+                <div class="bar-head"><span>Replayable run capture (CLI + SKILL.md)</span><strong>0% &rarr; 100%</strong></div>
+                <div class="bar-track"><div class="bar-fill blue" style="width: 100%"></div></div>
+              </div>
+              <div class="preprint-chip">
+                <strong>0 / 20 false alarms</strong> on matched valid scientific controls (bootstrap resampling, small replication cohorts).
+              </div>
+              <div class="inspector-foot">
+                <span>Claude Sonnet 5.5 &middot; Gemini 4</span>
+                <span>MIT / CC0</span>
+              </div>
+            </div>
+
+            <div class="tab-panel" id="panel-commons" role="tabpanel">
+              <div class="cmd-line">
+                <span>$ glimmer verify open-neural-commons</span>
+                <span class="cmd-cost">324 ms &middot; 0 B copied</span>
+              </div>
+              <ul class="check-list">
+                <li><span>OpenNeuro BIDS &amp; DANDI NWB archives</span><span class="check-tag blue">163 DATASETS</span></li>
+                <li><span>Indexed participants across 4 species</span><span class="check-tag blue">11,121 SUBJECTS</span></li>
+                <li><span>Content-addressed DataLad SHA256E files</span><span class="check-tag ok">508,345 FILES</span></li>
+                <li><span>Total verified scientific archive volume</span><span class="check-tag ok">61.75 TB</span></li>
+              </ul>
+              <div class="inspector-foot">
+                <span>opscientia/open-neural-commons-glimmer</span>
+                <span>DataLad + BIDS/NWB</span>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="evidence" class="stats-band">
+      <div class="wrap stats-grid">
+        <div class="stat-card">
+          <div class="stat-num">710+</div>
+          <div class="stat-label">Live Research Graph Nodes</div>
+          <p>
+            Production longitudinal neuroimaging repository (<a href="https://glimmer.science/explore/ads/" target="_blank" rel="noreferrer">ADS</a>) built in collaboration with Georgetown University CFMI.
+          </p>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num">61.75 TB</div>
+          <div class="stat-label">Indexed Neural Commons</div>
+          <p>
+            163 OpenNeuro &amp; DANDI BIDS/NWB datasets pinned to SHA-256 content hashes and verified in 324&nbsp;ms with zero local materialization.
+          </p>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num verified">0% &rarr; 100%</div>
+          <div class="stat-label">Replayable Run Capture</div>
+          <p>
+            Empirically verified lift in machine-replayable provenance across 130 sandboxed coding-agent sessions using tested <code>SKILL.md</code> guardrails.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="programs" class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="kicker">Flagship Public Goods</span>
+          <h2>Built for working labs, RSEs, and AI coding assistants</h2>
+          <p class="section-lead">
+            Every core tool is plain-text, Git-native, and openly licensed &mdash; designed to fit existing lab workflows in under 15 minutes with zero proprietary cloud lock-in.
+          </p>
+        </div>
+        <div class="cards-grid">
+          <article class="card">
+            <div class="card-meta">
+              <span class="pill blue">MIT License</span>
+              <span class="mono">glimmer.science</span>
+            </div>
+            <h3>Glimmer &amp; Glimmer Write</h3>
+            <p>
+              Local Python verification CLI, pre-commit privacy and staleness hook, and computable-preprint studio. Catches stale downstream tables, synthetic PRNG placeholders, <code>statcheck</code> mismatches, and raw participant-ID leaks in under one second at $0 LLM API cost.
+            </p>
+            <a class="card-link" href="https://github.com/opscientia/glimmer" target="_blank" rel="noreferrer">github.com/opscientia/glimmer &rarr;</a>
+          </article>
+
+          <article class="card">
+            <div class="card-meta">
+              <span class="pill green">MIT / CC0</span>
+              <span class="mono">Zero-LLM-Judge</span>
+            </div>
+            <h3>DeSciBench</h3>
+            <p>
+              Reproducible verification benchmark pairing realistic AI-assisted research software defects 1-to-1 with valid scientific controls &mdash; measuring both bug-catch sensitivity and false-alarm specificity across frontier coding agents.
+            </p>
+            <a class="card-link" href="https://glimmer.science" target="_blank" rel="noreferrer">Explore benchmarks on glimmer.science &rarr;</a>
+          </article>
+
+          <article class="card">
+            <div class="card-meta">
+              <span class="pill slate">DataLad + BIDS/NWB</span>
+              <span class="mono">163 Datasets</span>
+            </div>
+            <h3>Open Neural Discovery Commons</h3>
+            <p>
+              Federated, content-addressed neuroimaging and electrophysiology commons spanning 11,121 subjects and 508,345 files across OpenNeuro and DANDI &mdash; engineered for isolated, verifiable container execution.
+            </p>
+            <a class="card-link" href="https://github.com/opscientia/open-neural-commons-glimmer" target="_blank" rel="noreferrer">open-neural-commons-glimmer &rarr;</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="architecture" class="section arch-band">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="kicker">Three-Layer Open Stack</span>
+          <h2>From local pre-commit checks to verifiable multi-lab discovery</h2>
+        </div>
+        <div class="arch-grid">
+          <div class="arch-step">
+            <div class="arch-num">LAYER 01 &middot; EPISTEMIC BRAIN</div>
+            <h3>Glimmer CLI &amp; Glimmer Write</h3>
+            <p>Typed Markdown research graphs in Git binding raw inputs, analysis scripts, review controls, and manuscript numbers (<code>@stat{}</code>) with zero-API-cost deterministic auditing.</p>
+          </div>
+          <div class="arch-step">
+            <div class="arch-num">LAYER 02 &middot; CLEANROOM BENCH</div>
+            <h3>DataLad &amp; Content Custody</h3>
+            <p>Cryptographic <code>SHA256E</code> data custody across public archives and private DUA enclaves (<code>local-private</code>), verifying multi-TB cohorts without moving restricted records.</p>
+          </div>
+          <div class="arch-step">
+            <div class="arch-num">LAYER 03 &middot; VERIFIABLE COMPUTE</div>
+            <h3>Isolated Replay &amp; Peer Quorum</h3>
+            <p>Sandboxed <code>--network=none</code> container replay and signed cryptographic receipts enabling independent multi-lab verification without central cloud lock-in.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="governance" class="section gov-band">
+      <div class="wrap gov-grid">
+        <div>
+          <span class="kicker">501(c)(3) Transparency &amp; Governance</span>
+          <h2>Public-interest stewardship, open by default.</h2>
+          <p class="gov-copy">
+            <strong>Opscientia Labs Inc.</strong> is a California Nonprofit Public Benefit Corporation recognized by the IRS as a tax-exempt <strong>501(c)(3)</strong> public charity under IRC Section <code>170(b)(1)(A)(vi)</code>. All core software is released under OSI-approved open-source licenses (<code>MIT</code>), and all benchmarks, curricula, and guides under <code>CC0-1.0</code> or <code>CC-BY-4.0</code>.
+          </p>
+          <div class="cta-row">
+            <a class="btn-primary" href="mailto:shady@opsci.io">Partner or Fund Open Science</a>
+            <a class="btn-secondary" href="/llms.txt">Read /llms.txt</a>
+          </div>
+        </div>
+        <div class="ledger-card">
+          <div class="ledger-row">
+            <span>Legal Entity</span>
+            <strong>Opscientia Labs Inc.</strong>
+          </div>
+          <div class="ledger-row">
+            <span>IRS Classification</span>
+            <strong>501(c)(3) Public Charity</strong>
+          </div>
+          <div class="ledger-row">
+            <span>EIN</span>
+            <strong class="mono">87-3591887</strong>
+          </div>
+          <div class="ledger-row">
+            <span>Registered Address</span>
+            <strong>600 W Broadway Suite 660, San Diego, CA 92101</strong>
+          </div>
+          <div class="ledger-row">
+            <span>Exemption Effective</span>
+            <strong class="mono">2021-10-28</strong>
+          </div>
+          <div class="ledger-row">
+            <span>Contact</span>
+            <strong><a href="mailto:shady@opsci.io">shady@opsci.io</a></strong>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div>&copy; 2027 Opscientia Labs Inc. (OpSci), a U.S. 501(c)(3) public charity (EIN 87-3591887).</div>
+      <div class="footer-links">
+        <a href="https://glimmer.science" target="_blank" rel="noreferrer">Glimmer</a>
+        <a href="https://github.com/opscientia" target="_blank" rel="noreferrer">GitHub</a>
+        <a href="https://x.com/opscientia" target="_blank" rel="noreferrer">X (@opscientia)</a>
+        <a href="/privacy">Privacy &amp; Governance</a>
+        <a href="/llms.txt">llms.txt</a>
+        <a href="mailto:shady@opsci.io">shady@opsci.io</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var btns = document.querySelectorAll(".tab-btn");
+      var panels = document.querySelectorAll(".tab-panel");
+      btns.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var key = btn.getAttribute("data-tab");
+          btns.forEach(function (b) {
+            var active = b === btn;
+            b.classList.toggle("active", active);
+            b.setAttribute("aria-selected", active ? "true" : "false");
+          });
+          panels.forEach(function (p) {
+            p.classList.toggle("active", p.id === "panel-" + key);
+          });
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

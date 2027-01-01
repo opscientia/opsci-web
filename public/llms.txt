@@ -1,0 +1,18 @@
+# OpSci (Opscientia Labs Inc.)
+
+> U.S. 501(c)(3) nonprofit (EIN 87-3591887) building open-source verification infrastructure, benchmarks, and multi-terabyte research commons for trustworthy AI-assisted science.
+
+## Core Projects
+- [Glimmer](https://github.com/opscientia/glimmer): Local, Git-native Python verification toolkit, pre-commit privacy/staleness hook, and computable-preprint engine (`Glimmer Write`) under the MIT license.
+- [Glimmer Science](https://glimmer.science): Interactive computable preprints, live 710-node neuroimaging graph (`ADS`), and research commons explorer.
+- [Open Neural Discovery Commons](https://github.com/opscientia/open-neural-commons-glimmer): 163 DataLad-native BIDS & NWB datasets (11,121 subjects, 61.75 TB) pinned with SHA-256 provenance.
+
+## Key Capabilities
+- Deterministic, zero-API-cost scientific pre-commit checks (`glimmer doctor`, `glimmer audit`, `glimmer lint`, `glimmer rerun`).
+- Detects stale downstream derivatives, synthetic PRNG placeholder tables, statistical reporting mismatches (`statcheck`), retracted citations, and participant ID (`sub-*`) privacy leaks.
+- Cross-agent `SKILL.md` / `AGENTS.md` instruction packs for Claude Code, OpenAI Codex, Cursor, and GitHub Copilot.
+
+## Contact & Governance
+- Legal entity: Opscientia Labs Inc. (California Nonprofit Public Benefit Corporation, IRS 501(c)(3) public charity, EIN 87-3591887)
+- Registered address: 600 W Broadway Suite 660, San Diego, CA 92101-3544, USA
+- Contact: shady@opsci.io
